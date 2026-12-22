@@ -7,8 +7,8 @@ Total records: 24
 
 ## T01 – Normal Input
 - Expected: All required fields should contain valid values.
-- Observed: Only RUN-0001 manually inspected; full dataset validation pending.
-- Result: PARTIAL
+- Observed: Based on the 24 records provided, all required fields are populated, run IDs are unique, and durations are positive numbers.
+- Result: PASS
 
 ## T02 – Missing or Empty Input
 - Expected: Empty required fields should be detected.
