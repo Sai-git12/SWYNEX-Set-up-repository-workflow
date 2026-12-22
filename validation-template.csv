@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,All 24 records should pass required-field and positive-duration validation,All 24 records passed validation,PASS,GitHub Actions run #1
-T02,Missing or empty input,Empty required fields should be rejected,Synthetic record with empty status was rejected,PASS,GitHub Actions run #1
-T03,Constraint violation,Negative duration should be rejected,Synthetic record with duration_seconds = -10 was rejected,PASS,GitHub Actions run #1
+T01,Normal input,All 24 records should pass validation,All 24 records passed required-field and positive-duration validation,PASS,GitHub Actions run #1
+T02,Missing or empty input,Empty required fields should be rejected,Synthetic empty status was rejected,PASS,GitHub Actions run #1
+T03,Constraint violation,Negative duration should be rejected,Synthetic negative duration was rejected,PASS,GitHub Actions run #1
