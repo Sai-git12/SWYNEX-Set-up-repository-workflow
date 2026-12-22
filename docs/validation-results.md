@@ -7,7 +7,7 @@ Total records: 24
 
 ## T01 – Normal Input
 - Expected: All required fields should contain valid values.
-- Observed: Based on the 24 records provided, all required fields are populated, run IDs are unique, and durations are positive numbers.
+- Observed:All 24 records passed required-field and positive-duration validation.
 - Result: PASS
 
 ## T02 – Missing or Empty Input
@@ -19,8 +19,8 @@ Total records: 24
 ## T03 – Constraint Violation
 - Expected: Negative duration should be rejected.
 - Test Input: Synthetic record with duration_seconds = -10.
-- Observed: Not executed yet.
-- Result: NOT RUN
+- Observed: Negative duration rejected by validation script.
+- Result: PASS
 
 ## Assumptions
 - All five fields are required.
@@ -29,4 +29,4 @@ Total records: 24
 - Synthetic test records are used for negative testing.
 
 ## Limitations
-These are manual validation checks. No automated validation script has been implemented.
+Validation is automated using a Python script and GitHub Actions. Synthetic test records are used for negative testing. The script does not currently check duplicate run IDs or validate allowed stage and status values.
