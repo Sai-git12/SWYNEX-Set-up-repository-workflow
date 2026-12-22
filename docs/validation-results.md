@@ -13,8 +13,8 @@ Total records: 24
 ## T02 – Missing or Empty Input
 - Expected: Empty required fields should be detected.
 - Test Input: Synthetic record with empty status.
-- Observed: Not executed yet.
-- Result: NOT RUN
+- Observed: Empty status detected.
+- Result: PASS
 
 ## T03 – Constraint Violation
 - Expected: Negative duration should be rejected.
