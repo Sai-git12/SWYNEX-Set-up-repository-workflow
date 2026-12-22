@@ -14,13 +14,13 @@ Total records: 24
 - Expected: Empty required fields should be detected.
 - Test Input: Synthetic record with empty status.
 - Observed: Empty status detected.
-- Result: PASS
+- Result: NOT RUN
 
 ## T03 – Constraint Violation
 - Expected: Negative duration should be rejected.
 - Test Input: Synthetic record with duration_seconds = -10.
 - Observed: Negative duration detected.
-- Result: PASS
+- Result: NOT RUN
 
 ## Assumptions
 - All five fields are required.
